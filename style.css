@@ -1,0 +1,76 @@
+/* Modern Reset and Font Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* Grid Container for Cards */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Universal Card Styling with Shadows */
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 5px solid #3498db; /* Default accent border */
+}
+
+/* Hover effect for interactive feel */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Individual Card Colors & Accents */
+.card-task1 { border-top-color: #3498db; } /* Blue */
+.card-task2 { border-top-color: #2ecc71; } /* Green */
+.card-task3 { border-top-color: #9b59b6; } /* Purple */
+.card-task4 { border-top-color: #e67e22; } /* Orange */
+
+.card h3 {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Highlight styled results inside cards */
+.result-highlight {
+    font-weight: bold;
+    color: #2c3e50;
+    display: block;
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
